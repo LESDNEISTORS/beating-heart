@@ -1,0 +1,13 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_forever" id="ACid@?9bE/FM~yy2~pyx" x="0" y="0"><statement name="HANDLER"><block type="device_show_leds" id="AN^?W?HVu%6dj_Dj$_[["><field name="LEDS">`
+        . # # # . 
+        # . # . # 
+        # # # # # 
+        . # # # . 
+        . # # # .
+        `</field><next><block type="device_pause" id="}0Z;sZb:EMAXi0i^P]?g"><value name="pause"><shadow type="timePicker" id=";}v2[,i.w%d8p!B9Tt;{"><field name="ms">200</field></shadow></value><next><block type="device_show_leds" id="|YQdhCm/drbXqUEUHc,o"><field name="LEDS">`
+        . # # # . 
+        # . # . # 
+        # # # # # 
+        # . . . # 
+        . # # # .
+        `</field><next><block type="device_pause" id="0MG?:bssQJmu8U6NrJu_"><value name="pause"><shadow type="timePicker" id="@c7uT8JqkTih5.Vc.Sm]"><field name="ms">200</field></shadow></value></block></next></block></next></block></next></block></statement></block><block type="device_button_event" id="%gHd9^--{.v#i^|vs#)p" x="239" y="-8"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="music_playable_play" id="WEH:wZJo]i)tccbWS{91"><field name="playbackMode">music.PlaybackMode.UntilDone</field><value name="toPlay"><shadow type="music_string_playable" id="+7Av`3e+5(`5^MbrMmDr"><value name="melody"><shadow type="melody_editor" id="tmdj}#DMzYMB9+})Nn:m"><field name="melody">"D4 D4 D5 A4 - Ab4 - G4 - F4 D4 F4 G4"</field></shadow></value><value name="bpm"><shadow type="math_number_minmax" id="K;%xH^.IIQ{=~u]C9#e^"><mutation min="40" max="500" precision="0"></mutation><field name="SLIDER">120</field></shadow></value></shadow><block type="music_string_playable" id="zi`jPs_dCP=vFR/=3S(J"><value name="melody"><shadow type="melody_editor" id="!+xKHwK}p3Ii~bb%=$sc"><field name="melody">"D4 D4 D5 A4 - Ab4 - G4 - F4 D4 F4 G4"</field></shadow></value><value name="bpm"><shadow type="math_number_minmax" id="4/V{.V,2c3X]_M!kUpjG"><mutation min="40" max="500" precision="0"></mutation><field name="SLIDER">120</field></shadow></value></block></value></block></statement></block></xml>
